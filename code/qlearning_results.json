@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "episodes": 60000,
+    "states": 4520,
+    "seconds": 3.1,
+    "alpha": 0.5,
+    "gamma": 0.95,
+    "final_eval_1000_games": {
+      "easy": {
+        "win": 87.7,
+        "draw": 12.3,
+        "loss": 0.0
+      },
+      "medium": {
+        "win": 11.5,
+        "draw": 88.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    }
+  },
+  "history": [
+    {
+      "episode": 2000,
+      "epsilon": 0.958,
+      "easy": {
+        "win": 53.5,
+        "draw": 12.0,
+        "loss": 34.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 20.0,
+        "loss": 80.0
+      }
+    },
+    {
+      "episode": 4000,
+      "epsilon": 0.917,
+      "easy": {
+        "win": 61.0,
+        "draw": 12.5,
+        "loss": 26.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 27.0,
+        "loss": 73.0
+      }
+    },
+    {
+      "episode": 6000,
+      "epsilon": 0.875,
+      "easy": {
+        "win": 71.5,
+        "draw": 13.5,
+        "loss": 15.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 30.0,
+        "loss": 70.0
+      }
+    },
+    {
+      "episode": 8000,
+      "epsilon": 0.833,
+      "easy": {
+        "win": 71.0,
+        "draw": 14.5,
+        "loss": 14.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 40.0,
+        "loss": 60.0
+      }
+    },
+    {
+      "episode": 10000,
+      "epsilon": 0.792,
+      "easy": {
+        "win": 76.5,
+        "draw": 12.0,
+        "loss": 11.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 42.0,
+        "loss": 58.0
+      }
+    },
+    {
+      "episode": 12000,
+      "epsilon": 0.75,
+      "easy": {
+        "win": 77.5,
+        "draw": 16.5,
+        "loss": 6.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 43.0,
+        "loss": 57.0
+      }
+    },
+    {
+      "episode": 14000,
+      "epsilon": 0.708,
+      "easy": {
+        "win": 82.5,
+        "draw": 12.0,
+        "loss": 5.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 51.0,
+        "loss": 49.0
+      }
+    },
+    {
+      "episode": 16000,
+      "epsilon": 0.667,
+      "easy": {
+        "win": 81.5,
+        "draw": 14.0,
+        "loss": 4.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 70.0,
+        "loss": 30.0
+      }
+    },
+    {
+      "episode": 18000,
+      "epsilon": 0.625,
+      "easy": {
+        "win": 87.5,
+        "draw": 10.0,
+        "loss": 2.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 74.0,
+        "loss": 26.0
+      }
+    },
+    {
+      "episode": 20000,
+      "epsilon": 0.583,
+      "easy": {
+        "win": 83.5,
+        "draw": 14.5,
+        "loss": 2.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 86.0,
+        "loss": 14.0
+      }
+    },
+    {
+      "episode": 22000,
+      "epsilon": 0.542,
+      "easy": {
+        "win": 84.0,
+        "draw": 14.5,
+        "loss": 1.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 90.0,
+        "loss": 10.0
+      }
+    },
+    {
+      "episode": 24000,
+      "epsilon": 0.5,
+      "easy": {
+        "win": 82.5,
+        "draw": 17.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 94.0,
+        "loss": 6.0
+      }
+    },
+    {
+      "episode": 26000,
+      "epsilon": 0.458,
+      "easy": {
+        "win": 87.5,
+        "draw": 12.0,
+        "loss": 0.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 93.0,
+        "loss": 7.0
+      }
+    },
+    {
+      "episode": 28000,
+      "epsilon": 0.417,
+      "easy": {
+        "win": 87.0,
+        "draw": 12.5,
+        "loss": 0.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 97.0,
+        "loss": 3.0
+      }
+    },
+    {
+      "episode": 30000,
+      "epsilon": 0.375,
+      "easy": {
+        "win": 88.0,
+        "draw": 12.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 96.0,
+        "loss": 4.0
+      }
+    },
+    {
+      "episode": 32000,
+      "epsilon": 0.333,
+      "easy": {
+        "win": 89.5,
+        "draw": 10.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 34000,
+      "epsilon": 0.292,
+      "easy": {
+        "win": 87.0,
+        "draw": 12.5,
+        "loss": 0.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 99.0,
+        "loss": 1.0
+      }
+    },
+    {
+      "episode": 36000,
+      "epsilon": 0.25,
+      "easy": {
+        "win": 89.0,
+        "draw": 11.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 99.0,
+        "loss": 1.0
+      }
+    },
+    {
+      "episode": 38000,
+      "epsilon": 0.208,
+      "easy": {
+        "win": 84.0,
+        "draw": 16.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 40000,
+      "epsilon": 0.167,
+      "easy": {
+        "win": 91.5,
+        "draw": 8.0,
+        "loss": 0.5
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 42000,
+      "epsilon": 0.125,
+      "easy": {
+        "win": 90.0,
+        "draw": 10.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 44000,
+      "epsilon": 0.083,
+      "easy": {
+        "win": 88.5,
+        "draw": 11.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 46000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 84.0,
+        "draw": 16.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 48000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 85.5,
+        "draw": 14.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 50000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 89.5,
+        "draw": 10.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 52000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 88.5,
+        "draw": 11.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 54000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 87.5,
+        "draw": 12.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 56000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 85.5,
+        "draw": 14.5,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 58000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 84.0,
+        "draw": 16.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "episode": 60000,
+      "epsilon": 0.05,
+      "easy": {
+        "win": 88.0,
+        "draw": 12.0,
+        "loss": 0.0
+      },
+      "hard": {
+        "win": 0.0,
+        "draw": 100.0,
+        "loss": 0.0
+      }
+    }
+  ]
+}

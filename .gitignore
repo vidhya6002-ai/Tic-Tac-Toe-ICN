@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+server.log
+ids_log.csv
+key.pem
+cert.pem
+*.pcapng

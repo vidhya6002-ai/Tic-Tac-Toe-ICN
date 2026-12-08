@@ -1,0 +1,5 @@
+cryptography
+numpy
+scikit-learn
+joblib
+matplotlib
