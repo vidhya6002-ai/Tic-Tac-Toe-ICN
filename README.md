@@ -20,7 +20,7 @@ Two players on different laptops play Tic-Tac-Toe over a LAN. A multithreaded TC
 | [`ICN_Project_Report.docx`](ICN_Project_Report.docx) | Project report: abstract, introduction, literature survey, proposed method, results, conclusions and future work, references |
 | [`ICN_Project_Presentation.pptx`](ICN_Project_Presentation.pptx) | Presentation slides (14 slides), including the Wireshark capture of a live two-laptop game |
 | [`code/`](code) | The full Python implementation: server, GUI client, admin console, ML models and 21 tests (technical details in [`code/README.md`](code/README.md)) |
-| [`screenshots/`](screenshots) | Architecture diagram, the game window, and the Wireshark captures |
+| [`screenshots/`](screenshots) | Architecture diagram, game windows, server and admin output, IDS alerts, test results and Wireshark captures |
 
 ## Computer-networks concepts used
 
@@ -52,6 +52,18 @@ Captured on the server's Wi-Fi with the filter `tcp.port == 5555` (client 10.135
 - **Clean teardown:** QUIT, then FIN/ACK in both directions.
 
 ![Handshake and retransmission](screenshots/wireshark_handshake.jpg)
+
+## Screenshots
+
+| Two-player game over the network | Against the Q-learning AI |
+|---|---|
+| ![Two-player game](screenshots/02_two_player_game_win.png) | ![Q-learning AI](screenshots/03_vs_qlearning_ai.png) |
+
+**Intrusion detection catching live attacks** (server log):
+
+![IDS alerts](screenshots/07_server_ids_alerts.png)
+
+More in [`screenshots/`](screenshots): the login screen, server log, admin console, attack simulator and test results.
 
 ## How to run
 

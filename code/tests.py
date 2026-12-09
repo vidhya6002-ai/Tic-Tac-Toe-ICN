@@ -134,9 +134,13 @@ class TestIDS(unittest.TestCase):
 
 
 # ======================================================== integration tests
+OPEN_BOTS = []
+
+
 class Bot:
     def __init__(self, name, passcode, password=None):
         self.c = Connection(socket.create_connection(("127.0.0.1", PORT), timeout=5))
+        OPEN_BOTS.append(self)
         assert self.c.recv()["type"] == "AUTH_REQUIRED"
         if password:
             self.c.send("LOGIN", role="admin", password=password)
@@ -152,7 +156,8 @@ class Bot:
 
 def read_passcode():
     for _ in range(50):
-        codes = [l.split("PASSCODE:")[1].split()[0] for l in open("server.log") if "PASSCODE:" in l]
+        with open("server.log") as f:
+            codes = [l.split("PASSCODE:")[1].split()[0] for l in f if "PASSCODE:" in l]
         if codes:
             return codes[-1]
         time.sleep(0.1)
@@ -177,6 +182,10 @@ class TestNetwork(unittest.TestCase):
     def tearDownClass(cls):
         cls.proc.terminate()
         cls.proc.wait()
+
+    def tearDown(self):
+        while OPEN_BOTS:                          # close every test client's socket
+            OPEN_BOTS.pop().c.close()
 
     def test_wrong_passcode_rejected(self):
         b = Bot("eve", "000000" if self.code != "000000" else "111111")
